@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320">
+  <title>Orbital Console — START button states</title>
+  <desc>Original vector UI: normal, hover and disabled; each group has a rectangle and live START text.</desc>
+  <rect width="960" height="320" fill="#101820"/>
+  <g id="normal">
+    <text x="40" y="65" fill="#71808C" font-size="16" letter-spacing="3">01 / NORMAL</text>
+    <rect x="40" y="100" width="260" height="112" fill="#101820" stroke="#53D7F5" stroke-width="2"/>
+    <path d="M40 124 V100 H64 M276 212 H300 V188" fill="none" stroke="#E6F7FF" stroke-width="4"/>
+    <path d="M60 156 H76 M68 148 V164" fill="none" stroke="#53D7F5" stroke-width="2"/>
+    <text x="178" y="166" text-anchor="middle" fill="#E6F7FF" font-size="28" letter-spacing="4">START</text>
+    <path d="M40 236 H102 M112 236 H126" fill="none" stroke="#53D7F5" stroke-width="2"/>
+  </g>
+  <g id="hover">
+    <text x="350" y="65" fill="#53D7F5" font-size="16" letter-spacing="3">02 / HOVER</text>
+    <rect x="350" y="100" width="260" height="112" fill="#53D7F5" stroke="#E6F7FF" stroke-width="2"/>
+    <path d="M350 124 V100 H374 M586 212 H610 V188" fill="none" stroke="#E6F7FF" stroke-width="4"/>
+    <path d="M370 156 H386 M378 148 V164 M590 148 L598 156 L590 164" fill="none" stroke="#101820" stroke-width="2"/>
+    <text x="488" y="166" text-anchor="middle" fill="#101820" font-size="28" letter-spacing="4">START</text>
+    <path d="M350 236 H490 M500 236 H514" fill="none" stroke="#E6F7FF" stroke-width="2"/>
+  </g>
+  <g id="disabled">
+    <text x="660" y="65" fill="#71808C" font-size="16" letter-spacing="3">03 / DISABLED</text>
+    <rect x="660" y="100" width="260" height="112" fill="#101820" stroke="#71808C" stroke-width="2"/>
+    <path d="M660 124 V100 H684 M896 212 H920 V188" fill="none" stroke="#71808C" stroke-width="2"/>
+    <path d="M680 156 H696 M682 164 L694 148" fill="none" stroke="#71808C" stroke-width="2"/>
+    <text x="798" y="166" text-anchor="middle" fill="#71808C" font-size="28" letter-spacing="4">START</text>
+    <path d="M660 236 H722 M732 236 H746" fill="none" stroke="#71808C" stroke-width="2"/>
+  </g>
+</svg>

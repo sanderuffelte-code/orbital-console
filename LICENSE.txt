@@ -1,0 +1,11 @@
+Orbital Console - permission for original work
+Version 1.0.0
+
+To the extent that rights subsist in the original vector shapes and
+documentation created for this package, and the provider can grant those
+rights, the recipient may use, modify, combine and distribute them, including
+in commercial games. Attribution is not required.
+
+This permission does not include rights to fonts or other third-party
+materials. It is not a guarantee of exclusivity, copyright protection for
+AI output, or worldwide legal indemnification. This is not a CC0 declaration.

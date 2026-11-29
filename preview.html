@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orbital Console - static SVG preview</title>
+  <style>
+    body { margin: 0 auto; max-width: 1040px; padding: 24px;
+           background: #101820; color: #E6F7FF; font: 16px/1.6 sans-serif; }
+    h1, h2 { line-height: 1.25; }
+    img { display: block; width: 100%; height: auto; border: 1px solid #71808C; }
+    .states { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+              gap: 16px; margin-top: 24px; }
+    article { padding: 16px; border: 1px solid #71808C; }
+    code, a { color: #53D7F5; }
+  </style>
+</head>
+<body>
+  <h1>Orbital Console</h1>
+  <p>Three START button states. Static SVG artwork, not interactive controls.</p>
+  <img src="ui-kit.svg" width="960" height="320"
+       alt="START in three states: dark normal, cyan hover, and muted disabled.">
+  <section class="states" aria-label="State usage instructions">
+    <article>
+      <h2>01 / Normal</h2>
+      <p>Select group <code>normal</code> in a vector editor. Copy it to a new
+      document for your default button artwork.</p>
+    </article>
+    <article>
+      <h2>02 / Hover</h2>
+      <p>Select group <code>hover</code>. Copy it for the highlighted artwork;
+      connect it to your own pointer or focus logic.</p>
+    </article>
+    <article>
+      <h2>03 / Disabled</h2>
+      <p>Select group <code>disabled</code>. Copy it for the unavailable artwork;
+      disable interaction separately in your own application.</p>
+    </article>
+  </section>
+  <p>Each group includes its state label and decorative baseline. Remove these
+  in your editor if you only need the button; check bounds and background.</p>
+  <p>Live text uses your local default font. No fonts, raster images, engine
+  project or interaction code are included. No engine import is guaranteed.</p>
+  <p>AI-assisted original vector design. Read <a href="README.md">README</a>
+  and <a href="LICENSE.txt">permission and rights limits</a> before use.</p>
+</body>
+</html>
