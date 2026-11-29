@@ -57,3 +57,8 @@ receipt of the agreed inputs, with one recheck against that scope.
 Contact the public business address ambachtbestratingen@gmail.com to agree
 scope before ordering. This download is not an order or payment request.
 No engine integration or interactive implementation is included.
+## Preview and custom work
+
+Preview the v1.0.0 release: https://github.com/sanderuffelte-code/orbital-console/releases/tag/v1.0.0
+For a demo or custom-work inquiry, open an issue: https://github.com/sanderuffelte-code/orbital-console/issues
+This repository offers the static SVG/preview bundle; engine integration is not included.
